@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>אגמא · בריכות אקולוגיות קטנות לחצר ולמרפסת</title>
+<meta name="description" content="בריכות אקולוגיות קטנות בכלים ממוחזרים, עם דגי גמבוזיה שאוכלים את זחלי היתושים. בהשראת עקרונות הפרמקלצ'ר.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Suez+One&amp;family=Frank+Ruhl+Libre:wght@500;700&amp;family=Assistant:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pond:#22382c; --pond-2:#2f4a39; --reed:#7c8f4e; --lime:#c9d38a;
+    --clay:#b5532f; --clay-2:#d9895f; --mud:#efe4d0; --bone:#f7f1e6; --ink:#1d2620; --muted:#5d665c;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Assistant",system-ui,sans-serif;color:var(--ink);background:var(--bone);line-height:1.75;font-size:19px}
+  h1,h2,h3{font-family:"Suez One",serif;font-weight:400;line-height:1.15;margin:0 0 .45em}
+  h2{font-size:clamp(1.9rem,3.6vw,2.9rem)}
+  h3{font-size:1.25rem}
+  p{margin:0 0 1em}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+  .ph{background:#ffe98a;color:#3a3000;padding:0 5px}
+  .num{font-family:"Suez One",serif;font-size:1rem;color:var(--clay);display:flex;align-items:center;gap:12px;margin-bottom:14px}
+  .num::after{content:"";height:2px;width:56px;background:currentColor}
+
+  /* side nav strip */
+  header.bar{position:absolute;top:0;inset-inline:0;z-index:5;color:var(--bone)}
+  header.bar .wrap{display:flex;justify-content:space-between;align-items:center;height:78px}
+  .brand{font-family:"Suez One",serif;font-size:1.7rem;color:var(--lime);text-decoration:none;letter-spacing:.02em}
+  header.bar nav a{color:var(--bone);text-decoration:none;font-weight:600;font-size:.95rem;margin-inline-start:24px;opacity:.85}
+  header.bar nav a:hover{opacity:1;color:var(--lime)}
+  @media(max-width:820px){header.bar nav{display:none}}
+
+  /* hero: full dark, split */
+  .hero{background:var(--pond);color:var(--bone);padding:150px 0 0;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
+  .hero .big{font-family:"Suez One",serif;font-size:clamp(5rem,15vw,11rem);line-height:.85;color:var(--lime);margin:0}
+  .hero .meaning{font-size:1rem;color:var(--clay-2);margin:.6em 0 1.6em;letter-spacing:.03em}
+  .hero .namewrap{--s:clamp(5rem,15vw,11rem);position:relative;display:inline-block;font-size:var(--s);margin-bottom:calc(3.96rem - var(--s)*.19)}
+  .hero .namewrap .big{font-size:1em;padding-bottom:.2em}
+  .hero .namewrap .meaning{position:absolute;left:0;width:calc(var(--s)*.6);top:calc(var(--s)*.86);margin:0;white-space:nowrap;text-align:right;line-height:1.45;font-size:.95rem}
+  .hero h1{font-size:clamp(1.6rem,3vw,2.3rem);color:var(--bone)}
+  .hero .lead{color:#cbd6c7;max-width:30em;font-size:1.12rem}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin:1.4em 0 90px}
+  .btn{display:inline-block;padding:15px 30px;text-decoration:none;font-weight:700;border:2px solid var(--clay-2);transition:.2s}
+  .btn.solid{background:var(--clay);border-color:var(--clay);color:#fff}
+  .btn.solid:hover{background:var(--clay-2);border-color:var(--clay-2)}
+  .btn.line{color:var(--clay-2)}
+  .btn.line:hover{background:var(--clay-2);color:var(--pond)}
+  .hero svg{width:100%;max-width:470px;justify-self:center;display:block}
+  .hero svg.wave{display:block;width:100%;max-width:none;height:70px}
+  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero{padding-top:120px}.hero-actions{margin-bottom:30px}}
+
+  /* section 1: big statement + list rows */
+  .s-what{padding:90px 0 100px}
+  .s-what .intro{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;margin-bottom:56px}
+  .s-what .intro h2{color:var(--pond)}
+  .s-what .intro p{color:var(--muted)}
+  .rows{border-top:2px solid var(--ink)}
+  .row{display:grid;grid-template-columns:90px 1fr 1.6fr;gap:28px;padding:30px 0;border-bottom:1px solid #cfc3aa;align-items:baseline}
+  .row .n{font-family:"Suez One",serif;font-size:2.6rem;color:var(--reed);line-height:1}
+  .row h3{margin:0;color:var(--clay)}
+  .row p{margin:0;color:var(--muted)}
+  @media(max-width:860px){.s-what .intro{grid-template-columns:1fr;gap:16px}.row{grid-template-columns:60px 1fr}.row p{grid-column:2}}
+
+  /* section 2: mosquitoes, clay band with timeline */
+  .s-mosq{background:var(--clay);color:#fff4ec;padding:90px 0}
+  .s-mosq h2{color:#fff}
+  .s-mosq .num{color:var(--lime)}
+  .s-mosq > .wrap > p{max-width:42em;color:#ffe6d6}
+  .timeline{display:grid;grid-template-columns:repeat(4,1fr);margin-top:44px;position:relative}
+  .timeline::before{content:"";position:absolute;top:13px;inset-inline:0;height:2px;background:rgba(255,255,255,.45)}
+  .tl{padding-inline-end:22px;position:relative}
+  .tl i{display:block;width:28px;height:28px;border-radius:50%;background:var(--bone);border:6px solid var(--clay);box-shadow:0 0 0 2px rgba(255,255,255,.6);margin-bottom:18px;position:relative}
+  .tl:nth-child(3) i{background:var(--lime)}
+  .tl h3{color:#fff;margin-bottom:.25em}
+  .tl p{margin:0;font-size:.98rem;color:#ffe6d6}
+  @media(max-width:820px){.timeline{grid-template-columns:1fr;gap:26px}.timeline::before{display:none}}
+  .warn{margin-top:48px;background:var(--pond);color:var(--bone);padding:22px 26px;display:flex;gap:16px;align-items:flex-start}
+  .warn b{color:var(--lime)}
+  .warn svg{flex:none;margin-top:4px}
+
+  /* did-you-know: vintage card */
+  .mosq-top{display:grid;grid-template-columns:1fr 360px;gap:48px;align-items:center}
+  .mosq-top p{max-width:42em;color:#ffe6d6}
+  .vcard-wrap{display:flex;justify-content:center;padding:10px 0}
+  .vcard{position:relative;width:320px;background:#f1e6cc;border-radius:20px;padding:14px 16px 18px;transform:rotate(-3deg);
+    box-shadow:0 14px 30px rgba(40,20,10,.35), inset 0 0 26px rgba(140,100,50,.35), inset 0 0 0 1px rgba(120,90,50,.25);
+    font-family:"Frank Ruhl Libre",serif;color:#2a221b;transition:transform .4s}
+  .vcard:hover{transform:rotate(-1deg) translateY(-4px)}
+  .vcard::after{content:"";position:absolute;inset:0;border-radius:20px;pointer-events:none;opacity:.35;mix-blend-mode:multiply;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .35 0 0 0 0 .2 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"),
+      linear-gradient(115deg,transparent 47%,rgba(120,90,50,.12) 47.5%,transparent 48%)}
+  .vc-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:6px;direction:ltr}
+  .vc-grid{display:grid;grid-template-columns:1fr 1fr;width:40px;height:40px;border:1.5px solid #3b2f25;font-size:.8rem;line-height:1}
+  .vc-grid span{display:grid;place-items:center;border:.75px solid #3b2f25}
+  .vc-grid span:nth-child(2){color:#c0392b;font-weight:700}
+  .vc-letter{font-family:"Frank Ruhl Libre",serif;direction:rtl;font-size:2.5rem;font-weight:700;line-height:.9;padding-right:6px}
+  .vc-pic{display:block;width:100%;height:auto;border-radius:4px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.1)}
+  .vc-text{text-align:right;padding:12px 4px 0}
+  .vc-text h3{font-family:"Frank Ruhl Libre",serif;font-weight:700;color:#2a221b;font-size:1.9rem;margin:0 0 .1em}
+  .vc-text p{color:#2a221b!important;font-size:1.05rem;line-height:1.55;margin:0;max-width:none}
+  .vc-text em{font-style:normal;color:#c0392b;letter-spacing:.18em}
+  .vc-fly{animation:vfly 3.2s ease-in-out infinite;transform-box:view-box;transform-origin:150px 95px}
+  .vc-wing{transform-box:fill-box;transform-origin:50% 100%;animation:vflap .09s linear infinite alternate}
+  .vc-lazy{animation:vbreathe 3s ease-in-out infinite;transform-box:view-box;transform-origin:150px 200px}
+  .vc-grr{animation:vgrr 1.6s ease-in-out infinite}
+  @keyframes vfly{0%,100%{transform:translate(0,0) rotate(-2deg)}30%{transform:translate(-6px,-6px) rotate(2deg)}60%{transform:translate(5px,-3px) rotate(-1deg)}}
+  @keyframes vflap{from{transform:scaleY(1)}to{transform:scaleY(.4)}}
+  @keyframes vbreathe{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.02)}}
+  @keyframes vgrr{0%,100%{opacity:0;transform:translateY(2px)}40%,70%{opacity:1;transform:translateY(0)}}
+  @media(prefers-reduced-motion:reduce){.vc-fly,.vc-wing,.vc-lazy,.vc-grr{animation:none}}
+  @media(max-width:900px){.mosq-top{grid-template-columns:1fr;gap:30px}}
+
+  /* spraying */
+  .s-spray{background:var(--mud);padding:100px 0}
+  .spray-head{display:grid;grid-template-columns:1fr 260px;gap:40px;align-items:center}
+  .s-spray h2{color:var(--pond)}
+  .s-spray p{color:var(--muted)}
+  .plaster{background:#e7b48f;color:var(--pond);padding:0 .25em;display:inline-block;transform:rotate(-2deg)}
+  .bandaid{width:100%;max-width:260px}
+  .harms{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border-top:2px solid var(--ink)}
+  .harm{padding:26px 22px 26px 0;border-inline-start:1px solid #cfc3aa;padding-inline-start:22px}
+  .harm:first-child{border-inline-start:0;padding-inline-start:0}
+  .hn{font-family:"Suez One",serif;font-size:2.4rem;color:var(--clay);line-height:1;display:block;margin-bottom:10px}
+  .harm h3{color:var(--pond)}
+  .harm p{margin:0;font-size:.98rem}
+  @media(max-width:900px){.harms{grid-template-columns:1fr 1fr}.harm:nth-child(3){border-inline-start:0;padding-inline-start:0}}
+  @media(max-width:560px){.harms{grid-template-columns:1fr}.harm{border-inline-start:0;padding-inline-start:0;border-bottom:1px solid #cfc3aa}.spray-head{grid-template-columns:1fr}.bandaid{max-width:180px}}
+  .why-plaster{background:var(--pond);color:var(--bone);padding:30px 34px;margin-top:40px}
+  .why-plaster h3{color:var(--lime)}
+  .why-plaster p{color:#cbd6c7;margin:0;max-width:52em}
+  .vs{display:grid;grid-template-columns:1fr 1fr;margin-top:4px;gap:4px}
+  .vs-col{padding:26px 34px}
+  .vs-col ul{margin:0;padding:0;list-style:none}
+  .vs-col li{padding:6px 0;display:flex;gap:10px}
+  .vs-col.bad{background:#e2d3b8}
+  .vs-col.bad h3{color:var(--clay)}
+  .vs-col.bad li::before{content:"✕";color:var(--clay);font-weight:700}
+  .vs-col.good{background:var(--lime)}
+  .vs-col.good h3{color:var(--pond)}
+  .vs-col.good li::before{content:"✓";color:var(--pond);font-weight:700}
+  @media(max-width:640px){.vs{grid-template-columns:1fr}}
+
+  /* section 3: containers, mosaic */
+  .s-cont{padding:100px 0}
+  .s-cont .head{max-width:46em}
+  .s-cont h2{color:var(--pond)}
+  .s-cont .head p{color:var(--muted)}
+  .mosaic{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:auto auto;gap:4px;margin-top:44px;background:var(--ink);border:4px solid var(--ink)}
+  .tile{background:var(--mud);padding:30px}
+  .tile.big{grid-row:span 2;background:var(--pond-2);color:var(--bone);display:flex;flex-direction:column;justify-content:flex-end;min-height:300px}
+  .tile.big h3{color:var(--lime);font-size:1.6rem}
+  .tile.big p{color:#cbd6c7}
+  .tile .ico{font-size:2.1rem;margin-bottom:8px;display:block}
+  .tile h3{color:var(--pond)}
+  .tile p{margin:0;color:var(--muted);font-size:.98rem}
+  .tile.stat{background:var(--lime)}
+  .tile.stat h3{color:var(--pond)}
+  .tile.stat p{color:var(--pond-2)}
+  @media(max-width:860px){.mosaic{grid-template-columns:1fr 1fr}.tile.big{grid-column:span 2;grid-row:auto;min-height:0}}
+
+  @media(max-width:520px){.mosaic{grid-template-columns:1fr}.tile.big{grid-column:auto}}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--ink);border:4px solid var(--ink);border-top:0}
+  @media(max-width:700px){.stats{grid-template-columns:1fr}}
+  .check{margin-top:26px;color:var(--muted);font-size:.96rem;display:flex;gap:10px}
+  .check::before{content:"✓";color:var(--reed);font-weight:700}
+
+  /* section 4: principles on dark, two columns w/ big numbers */
+  .s-prin{background:var(--pond);color:var(--bone);padding:100px 0}
+  .s-prin h2{color:var(--lime)}
+  .s-prin .num{color:var(--clay-2)}
+  .plist{columns:2;column-gap:64px;margin-top:36px;padding:0;list-style:none;counter-reset:p}
+  .plist li{break-inside:avoid;padding:18px 0 18px;border-top:1px solid rgba(201,211,138,.25);counter-increment:p;display:flex;gap:18px}
+  .plist li::before{content:counter(p,hebrew);font-family:"Suez One",serif;color:var(--clay-2);font-size:1.4rem;min-width:28px}
+  .plist p{margin:0;color:#cbd6c7}
+  .plist b{color:var(--bone)}
+  @media(max-width:760px){.plist{columns:1}}
+
+  /* section 5: about, offset photo frames */
+  .s-about{padding:110px 0}
+  .s-about .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:70px;align-items:center}
+  .frames{position:relative;height:380px}
+  .frame{position:absolute;width:58%;aspect-ratio:3/4;background:var(--mud);border:10px solid #fff;box-shadow:0 18px 40px rgba(29,38,32,.18);display:grid;place-items:center;color:var(--muted);font-size:.9rem;text-align:center}
+  .frame:first-child{top:0;inset-inline-start:0;transform:rotate(-4deg)}
+  .frame:last-child{bottom:0;inset-inline-end:0;transform:rotate(3deg);background:#e4e9cf}
+  .s-about h2{color:var(--pond)}
+  .s-about p{color:var(--muted)}
+  .credit-link{color:inherit;text-decoration:underline;text-decoration-color:var(--clay);text-underline-offset:3px}
+  .teacher{border-inline-start:4px solid var(--clay);padding-inline-start:18px;margin:1.2em 0;color:var(--ink)!important}
+  .frame{display:flex!important;flex-direction:column;padding:0 0 4px;border-bottom-width:6px!important}
+  .frame img{flex:1;min-height:0;width:100%;object-fit:cover;display:block}
+  .frame .cap{margin:0;padding:8px 4px 2px;font-family:'Suez One',serif;font-size:1.05rem;color:var(--ink);text-align:center}
+  @media(max-width:860px){.s-about .wrap{grid-template-columns:1fr;gap:40px}.frames{height:320px;max-width:420px}}
+
+  /* contact: lime band */
+  .s-contact{background:var(--lime);padding:90px 0;text-align:center}
+  .s-contact h2{color:var(--pond);font-size:clamp(2.2rem,4.4vw,3.4rem)}
+  .s-contact .num{justify-content:center;color:var(--clay)}
+  .s-contact .num::before{content:"";height:2px;width:56px;background:currentColor}
+  .s-contact p{color:var(--pond-2);max-width:36em;margin:0 auto 1.6em}
+  .s-contact .btn.solid{background:var(--pond);border-color:var(--pond)}
+  .s-contact .btn.solid:hover{background:var(--pond-2)}
+  .s-contact .btn.line{color:var(--pond);border-color:var(--pond)}
+  .s-contact .btn.line:hover{background:var(--pond);color:var(--lime)}
+  footer{background:var(--ink);color:#9aa597;padding:26px 0;font-size:.9rem}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  footer b{font-family:"Suez One",serif;font-weight:400;color:var(--lime)}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top">אַגְמָא</a>
+    <nav>
+      <a href="#what">מהי בריכה אקולוגית</a>
+      <a href="#mosquitoes">יתושים</a>
+      <a href="#spraying">למה לא לרסס</a>
+      <a href="#containers">כלים ממוחזרים</a>
+      <a href="#about">מי אנחנו</a>
+      <a href="#contact">צרו קשר</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="namewrap">
+        <p class="big">אַגְמָא</p>
+        <p class="meaning">*בארמית - מקווה מים עומדים,<br>אגם קטן, או ביצה</p>
+      </div>
+      <h1>בריכה אקולוגית קטנה נגד יתושים</h1>
+      <p class="lead">חשבתם שמים עומדים מושכים יתושים? אז צדקתם! אבל מה אם דווקא במים האלה מסתתר אויב מס׳ 1 של היתושים? אנו מגייסות את דגי הגמבוזיה למשימה: בשבילם ביצי היתושים הן בופה פתוח. רק מוסיפים צמחי מים, ומקבלים פינת טבע קטנה ושוקקת חיים – בחצר או במרפסת.</p>
+      <div class="hero-actions">
+        <a class="btn solid" href="#contact">רוצים בריכה?</a>
+        <a class="btn line" href="#what">איך זה עובד</a>
+      </div>
+    </div>
+    <svg viewBox="0 0 420 380" role="img" aria-label="איור של בריכה קטנה בחבית ממוחזרת עם צמחים ודגים">
+      <circle cx="210" cy="190" r="170" fill="#2f4a39"></circle>
+      <path d="M150 180 C145 120 150 80 160 50" stroke="#c9d38a" stroke-width="6" fill="none" stroke-linecap="round"></path>
+      <path d="M170 180 C172 130 180 100 195 80" stroke="#7c8f4e" stroke-width="6" fill="none" stroke-linecap="round"></path>
+      <path d="M135 182 C125 140 118 115 105 95" stroke="#c9d38a" stroke-width="5" fill="none" stroke-linecap="round"></path>
+      <ellipse cx="160" cy="54" rx="6" ry="16" fill="#b5532f"></ellipse>
+      <path d="M70 175 L350 175 L330 330 Q210 350 90 330 Z" fill="#b5532f"></path>
+      <path d="M78 225 Q210 242 342 225" stroke="#8a3c20" stroke-width="7" fill="none"></path>
+      <path d="M86 290 Q210 308 334 290" stroke="#8a3c20" stroke-width="7" fill="none"></path>
+      <g stroke="#9c4626" stroke-width="2" opacity=".7"><path d="M120 180 L125 332"></path><path d="M170 180 L172 340"></path><path d="M250 180 L248 340"></path><path d="M300 180 L295 334"></path></g>
+      <ellipse cx="210" cy="175" rx="140" ry="24" fill="#1d2620"></ellipse>
+      <ellipse cx="210" cy="173" rx="128" ry="18" fill="#3d6650"></ellipse>
+      <path d="M255 170 a22 9 0 1 0 1 -1 z" fill="#c9d38a"></path>
+      <path d="M255 170 L276 167" stroke="#3d6650" stroke-width="3"></path>
+      <path d="M220 182 a16 6 0 1 0 1 -1 z" fill="#7c8f4e"></path>
+      <circle cx="262" cy="160" r="7" fill="#f7f1e6"></circle><circle cx="262" cy="160" r="3" fill="#d9895f"></circle>
+      <g fill="#d9895f"><path d="M300 176 q10 -6 20 0 q-10 6 -20 0z M320 176 l7 -5 v10z"></path></g>
+      <g fill="#d9895f" opacity=".85"><path d="M175 180 q8 -5 16 0 q-8 5 -16 0z M175 180 l-6 -4 v8z"></path></g>
+      <g stroke="#a8c4ad" stroke-width="2" fill="none" opacity=".7"><path d="M120 168 q10 -4 20 0"></path><path d="M290 164 q8 -3 16 0"></path></g>
+      <g transform="translate(300 90)"><line x1="0" y1="0" x2="30" y2="0" stroke="#c9d38a" stroke-width="3" stroke-linecap="round"></line><ellipse cx="12" cy="-7" rx="10" ry="4" fill="#f7f1e6" opacity=".7"></ellipse><ellipse cx="12" cy="7" rx="10" ry="4" fill="#f7f1e6" opacity=".7"></ellipse></g>
+    </svg>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C240 0 480 70 720 36 C960 4 1200 64 1440 30 L1440 70 L0 70 Z" fill="#f7f1e6"></path></svg>
+</section>
+
+<section class="s-what" id="what">
+  <div class="wrap">
+    <div class="num">01 · מהי בריכה אקולוגית</div>
+    <div class="intro">
+      <h2>אקווריום טבעי קטן.<div>יושב בחצר או במרפסת.&nbsp;</div><div>אין צורך במשאבה או כימיקלים.</div></h2>
+      <div>
+        <p>בריכה אקולוגית היא גוף מים קטן שבו צמחים, דגים ומיקרואורגניזמים חיים יחד בסימביוזה. הצמחים מנקים את המים מפסולת ומספקים צל וחמצן, הדגים אוכלים את זחלי היתושים, וכך נוצר איזון טבעי ויציב, בדיוק כמו בטבע.</p>
+        <p></p><div>אין צורך בפילטר, משאבה או חומרי ניקוי. הסוד הוא בתכנון נכון: התאמת הכלי, המיקום, הצמחייה והדגים, כך שכל המרכיבים יעבדו יחד בתנאי המים הקיימים ליצירת מערכת אקולוגית מאוזנת.</div><p></p>
+      </div>
+    </div>
+    <div class="rows">
+      <div class="row"><span class="n">א</span><h3>לא צריך גודל של בריכת שחייה</h3><p>גם מיכל קטן של עשרות ליטרים בודדים יכול להחזיק מערכת מאוזנת. בריכה קטנה מתאימה למרפסת, ולגינה קטנה או גדולה.&nbsp;</p></div>
+      <div class="row"><span class="n">ב</span><h3>היא לא חייבת להיות בתוך האדמה</h3><p>לא צריך לחפור בור או להפוך את הגינה. אפשר להקים בריכה מוגבהת בכלי עומד, בלי עבודות תשתית ובלי להתחייב למיקום קבוע. וכשעוברים דירה? הבריכה יכולה לעבור איתכם. בונוס: בריכה כזו היא קלה יותר לתחזוקה, ובטוחה יותר לילדים ולחיות מחמד.</p></div>
+      <div class="row"><span class="n">ג</span><h3>לא צריך לקנות מיכל מיוחד</h3><p>הכלי של הבריכה יכול להיות חבית ישנה, אמבטיה שיצאה משימוש או עציץ גדול שאנו נאטום את חוריו. במקום לקנות מיכל חדש, אנחנו נותנות חיים שניים לחפץ שכבר קיים.<br><br>הכלי של הבריכה יכול להיות חבית ישנה, אמבטיה שיצאה משימוש או עציץ גדול שנאטום את חוריו. באופן כללי, אנו דוגלות בשיטה: למה לקנות חדש כשאפשר להשתמש במה שכבר יש? שימוש חוזר בכלים קיימים חוסך את הצורך לייצר מיכל חדש — וגם לא מעט משאבים בדרך.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-mosq" id="mosquitoes">
+  <div class="wrap">
+    <div class="num">02 · איך זה עוזר נגד יתושים</div>
+    <div class="mosq-top">
+      <div>
+        <h2>היתושות מטילות ביצים, והדגים חוגגים</h2>
+        <p>יתושות תמיד תחפשנה את מקור המים העומדים הגדול ביותר באיזור כדי להטיל שם ביציהן לקיום מצוות הקמת הדור הבא. בבריכה שלנו, שתמיד תנצח את כל השלוליות הנסתרות אצלכם בסביבה,&nbsp;ממתינים בסבלנות דגי גמבוזיה לנשנוש הבא שלהם. הזחלים לא מגיעים לבגרות, כי הם נאכלים מיד. כך הבריכה הופכת ממקור של יתושים למעין ״מלכודת דבש״ שמצמצמת משמעותית את אוכלוסייתם.<br><br>ומה הפטנט הגדול? היתושות, כפרה עליהן, לא לומדות לקח! הן תמיד תחזורנה שוב לאותה המלכודת להטיל ביצים כל פעם מחדש 🦟🥚☠️</p>
+      </div>
+      <aside class="vcard-wrap">
+        <div class="vcard">
+          <div class="vc-top">
+            <div class="vc-grid" aria-hidden="true"><span>ת</span><span>י</span><span>ש</span><span>ו</span></div>
+            <div class="vc-letter" aria-hidden="true">הידעת?</div>
+          </div>
+          <svg class="vc-pic" viewBox="0 0 260 250" role="img" aria-label="איור בסגנון קלפים ישנים: יתוש זכר שרוע על ספה אדומה ומגרבץ, ויתושה נקבה עם כובע עפה מעליו">
+            <defs>
+              <linearGradient id="vsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd7dc"></stop><stop offset=".55" stop-color="#e9e6cf"></stop><stop offset="1" stop-color="#efe2c0"></stop></linearGradient>
+              <linearGradient id="vsofa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9534b"></stop><stop offset="1" stop-color="#8e3530"></stop></linearGradient>
+              <radialGradient id="vwing" cx=".4" cy=".4" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".9"></stop><stop offset="1" stop-color="#cfe2e4" stop-opacity=".55"></stop></radialGradient>
+            </defs>
+            <rect width="260" height="250" fill="url(#vsky)"></rect>
+            <circle cx="196" cy="58" r="30" fill="#f5d77e" opacity=".9"></circle>
+            <g fill="#fff" opacity=".55"><circle cx="40" cy="40" r="1.5"></circle><circle cx="52" cy="30" r="1"></circle><circle cx="30" cy="55" r="1.2"></circle><circle cx="62" cy="48" r="1"></circle><circle cx="24" cy="34" r="1"></circle></g>
+            <!-- ground -->
+            <path d="M0 196 C40 186 80 194 130 190 C180 186 220 194 260 188 V250 H0 Z" fill="#e6d4a4"></path>
+            <path d="M0 212 C50 206 100 214 150 208 C200 204 230 212 260 208 V250 H0 Z" fill="#d9c18c" opacity=".6"></path>
+            <g fill="#efe3c6" stroke="#a8956f" stroke-width="1"><ellipse cx="34" cy="232" rx="9" ry="4"></ellipse><ellipse cx="58" cy="240" rx="6" ry="3"></ellipse><ellipse cx="214" cy="236" rx="10" ry="4"></ellipse><ellipse cx="236" cy="226" rx="6" ry="3"></ellipse><ellipse cx="120" cy="242" rx="7" ry="3"></ellipse></g>
+            <!-- grass & flowers -->
+            <g stroke="#6f8f4a" stroke-width="1.6" fill="none" stroke-linecap="round">
+              <path d="M10 200 q2 -26 -6 -44"></path><path d="M16 200 q4 -30 12 -48"></path><path d="M22 200 q-2 -20 4 -34"></path>
+              <path d="M240 194 q-2 -40 8 -70"></path><path d="M234 194 q-6 -30 -16 -50"></path><path d="M248 194 q4 -24 10 -36"></path><path d="M228 196 q0 -18 -6 -28"></path>
+            </g>
+            <g fill="#7f9c55"><path d="M246 130 q-10 4 -12 14 q10 -2 12 -14z"></path><path d="M226 150 q10 0 14 8 q-10 2 -14 -8z"></path></g>
+            <g stroke="#3b2f25" stroke-width=".8">
+              <g fill="#cf4b3a"><circle cx="30" cy="172" r="4"></circle><circle cx="36" cy="168" r="4"></circle><circle cx="38" cy="175" r="4"></circle><circle cx="32" cy="179" r="4"></circle><circle cx="26" cy="176" r="4"></circle></g>
+              <circle cx="32" cy="174" r="2.6" fill="#f2c94c"></circle>
+              <g fill="#cf4b3a"><circle cx="12" cy="150" r="3"></circle><circle cx="17" cy="147" r="3"></circle><circle cx="18" cy="153" r="3"></circle><circle cx="12" cy="156" r="3"></circle><circle cx="8" cy="152" r="3"></circle></g>
+              <circle cx="13" cy="152" r="2" fill="#f2c94c"></circle>
+              <g fill="#8fb3d9"><path d="M218 148 q4 -10 10 0 q-4 6 -10 0z"></path></g>
+            </g>
+            <!-- sofa -->
+            <g stroke="#4a1e1b" stroke-width="1.6" stroke-linejoin="round">
+              <path d="M62 196 C58 158 70 146 130 146 C190 146 202 158 198 196 Z" fill="url(#vsofa)"></path>
+              <g fill="#5e2421" stroke="none" opacity=".7"><circle cx="96" cy="164" r="2"></circle><circle cx="130" cy="160" r="2"></circle><circle cx="164" cy="164" r="2"></circle><circle cx="113" cy="178" r="2"></circle><circle cx="147" cy="178" r="2"></circle></g>
+              <rect x="56" y="188" width="148" height="22" rx="9" fill="#bf5a51"></rect>
+              <path d="M46 178 C44 166 62 164 66 176 L68 214 H50 Z" fill="#a84640"></path>
+              <path d="M214 178 C216 166 198 164 194 176 L192 214 H210 Z" fill="#a84640"></path>
+              <g fill="#5b3a22"><path d="M60 214 l-3 10 h6 z"></path><path d="M200 214 l3 10 h-6 z"></path></g>
+            </g>
+            <!-- lazy male mosquito lounging on the sofa -->
+            <g class="vc-lazy" stroke="#3b2f25" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round">
+              <ellipse cx="146" cy="172" rx="20" ry="11" fill="url(#vwing)" transform="rotate(-22 146 172)"></ellipse>
+              <ellipse cx="160" cy="176" rx="17" ry="9" fill="url(#vwing)" transform="rotate(-8 160 176)"></ellipse>
+              <path d="M128 186 C150 176 186 178 196 186 C190 196 150 198 128 192 Z" fill="#a89377"></path>
+              <g stroke="#6e5a40" stroke-width="1.2" fill="none"><path d="M146 180 q-2 7 0 14"></path><path d="M160 179 q-2 8 0 15"></path><path d="M174 181 q-2 7 0 12"></path></g>
+              <ellipse cx="118" cy="184" rx="14" ry="11" fill="#9b856a"></ellipse>
+              <!-- legs over the sofa edge, slippers -->
+              <g fill="none"><path d="M120 194 C118 204 110 210 104 222"></path><path d="M128 194 C130 206 128 212 126 224"></path><path d="M178 192 C186 200 196 206 206 204"></path><path d="M188 190 C198 194 210 190 220 196"></path></g>
+              <g fill="#3f6fa3"><ellipse cx="100" cy="224" rx="6" ry="3.2"></ellipse><ellipse cx="123" cy="226" rx="6" ry="3.2"></ellipse></g>
+              <g fill="none"><path d="M108 182 C100 176 94 170 88 166"></path></g>
+              <!-- newspaper -->
+              <g transform="rotate(-14 84 160)"><rect x="70" y="150" width="24" height="18" fill="#f4eedd"></rect><g stroke="#9a8f7a" stroke-width="1"><path d="M74 155 h16 M74 159 h16 M74 163 h10"></path></g></g>
+              <!-- head resting on the arm -->
+              <circle cx="96" cy="176" r="15" fill="#b39d7f"></circle>
+              <!-- bushy male antennae -->
+              <g fill="none" stroke-width="1.2"><path d="M92 162 C86 150 80 144 72 142"></path><path d="M100 162 C102 150 106 142 114 138"></path></g>
+              <g fill="none" stroke-width=".8"><path d="M86 152 l-4 -4 M84 149 l-5 -1 M80 146 l-3 -4 M76 144 l-4 0 M88 155 l-5 -2"></path><path d="M102 152 l4 -4 M104 148 l5 -2 M108 144 l2 -5 M111 141 l4 -1 M101 156 l5 -1"></path></g>
+              <!-- sleepy grumpy face -->
+              <circle cx="90" cy="174" r="5" fill="#fff"></circle><circle cx="101" cy="172" r="4.5" fill="#fff"></circle>
+              <path d="M85 172 q5 -3 10 0" fill="#b39d7f"></path><path d="M97 170 q4 -3 9 0" fill="#b39d7f"></path>
+              <circle cx="90" cy="175.5" r="1.8" fill="#2a221b" stroke="none"></circle><circle cx="101" cy="173.5" r="1.6" fill="#2a221b" stroke="none"></circle>
+              <path d="M90 184 q5 -3 10 0" fill="none"></path>
+              <path d="M84 180 l-12 6" fill="none" stroke-width="1.6"></path>
+              <!-- grumble scribble -->
+              <path class="vc-grr" d="M72 128 l4 -5 l3 5 l4 -6 l3 6 l4 -5" fill="none" stroke="#c0392b" stroke-width="1.4"></path>
+            </g>
+            <!-- busy female mosquito flying, with a little hat -->
+            <g class="vc-fly" stroke="#3b2f25" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round">
+              <g class="vc-wing"><ellipse cx="150" cy="70" rx="9" ry="20" fill="url(#vwing)" transform="rotate(-25 150 86)"></ellipse><ellipse cx="162" cy="72" rx="8" ry="18" fill="url(#vwing)" transform="rotate(20 162 88)"></ellipse></g>
+              <path d="M160 92 C176 92 196 98 206 108 C202 114 182 110 160 100 Z" fill="#8d7c63"></path>
+              <g stroke="#e9a3a3" stroke-width="2" fill="none"><path d="M176 94 q-1 6 -2 9"></path><path d="M188 98 q-1 5 -2 8"></path></g>
+              <ellipse cx="150" cy="94" rx="11" ry="9" fill="#9b856a"></ellipse>
+              <g fill="none"><path d="M146 102 q-4 14 -14 22"></path><path d="M154 103 q2 14 -4 26"></path><path d="M162 101 q10 10 12 22"></path></g>
+              <circle cx="132" cy="88" r="11" fill="#b39d7f"></circle>
+              <path d="M122 86 L96 98" fill="none" stroke-width="1.8"></path>
+              <circle cx="128" cy="86" r="3.6" fill="#fff"></circle><circle cx="127" cy="86.5" r="1.6" fill="#2a221b" stroke="none"></circle>
+              <path d="M124 81 l6 1" fill="none"></path>
+              <path d="M128 94 q3 2 6 0" fill="none"></path>
+              <!-- hat with feather -->
+              <path d="M122 80 C124 70 142 68 144 78 Z" fill="#e7a0a8"></path><path d="M118 80 h30" fill="none" stroke-width="2"></path>
+              <path d="M140 72 C150 62 158 60 166 62 C158 66 150 70 142 76" fill="#f3e2a8"></path>
+              <!-- tiny handbag -->
+              <path d="M150 124 h10 v8 h-10 z" fill="#5b8a5a"></path><path d="M152 124 q3 -6 6 0" fill="none"></path>
+            </g>
+          </svg>
+          <div class="vc-text">
+            
+            <p>יתושים בכלל לא עוקצים. אלה היתושות <em>הנקבות</em> שעוקצות! היתושים הבנים סתם יושבים על הספה ומגרבצים...</p>
+          </div>
+        </div>
+      </aside>
+    </div>
+    <div class="timeline">
+      <div class="tl"><i></i><h3>הטלה</h3><p>היתושה מטילה ביצים על פני מים מתוקים עומדים. הדגים מריחים את הביצים וזוללים אותם תוך זמן קצר.</p></div>
+      <div class="tl"><i></i><h3>זחלים</h3><p>במקרה הנדיר שכמה ביצים שרדו, תוך יום־יומיים בוקעים זחלים גדולים יותר שנזללים אף הם במהרה.</p></div>
+      <div class="tl"><i></i><h3>גמבוזיה</h3><p>דג קטן ועמיד, שבולע זחלי יתושים בכמויות גדולות.</p></div>
+      <div class="tl"><i></i><h3>איזון</h3><p>פחות יתושים בוגרים, בלי ריסוס ובלי רעלים.</p></div>
+    </div>
+    <div class="warn">
+      <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M11 2 L21 20 H1 Z" fill="none" stroke="#c9d38a" stroke-width="2"></path><path d="M11 8 v6 M11 16.5 v.5" stroke="#c9d38a" stroke-width="2" stroke-linecap="round"></path></svg>
+      <p style="margin:0"><b>חשוב לומר:</b>&nbsp;דגי גמבוזיה מתאימים אך ורק לבריכות פרטיות וסגורות. מטבעם הם תוקפנים כלפי דגים אחרים ולכן אסור לשחרר אותם לנחלים, למעיינות או לבריכות חורף, שם הם עלולה לפגוע במינים מקומיים.</p>
+    </div>
+  </div>
+</section>
+
+<section class="s-spray" id="spraying">
+  <div class="wrap">
+    <div class="spray-head">
+      <div>
+        <div class="num">03 · למה לא לרסס</div>
+        <h2>ריסוס זה&nbsp;<span class="plaster">פלסטר</span></h2>
+        <p>הזמנת מדביר היא במקרה הטוב פתרון זמני. די מהר היתושים חוזרים וצריך לרסס כל פעם מחדש.</p>
+      </div>
+      <svg class="bandaid" viewBox="0 0 220 120" aria-hidden="true">
+        <g transform="rotate(-14 110 60)">
+          <rect x="10" y="32" width="200" height="56" rx="28" fill="#e7b48f"></rect>
+          <rect x="78" y="32" width="64" height="56" fill="#f2d2b6"></rect>
+          <g fill="#c98d66"><circle cx="35" cy="50" r="2.5"></circle><circle cx="50" cy="66" r="2.5"></circle><circle cx="35" cy="72" r="2.5"></circle><circle cx="185" cy="50" r="2.5"></circle><circle cx="170" cy="66" r="2.5"></circle><circle cx="185" cy="72" r="2.5"></circle><circle cx="96" cy="52" r="2"></circle><circle cx="110" cy="66" r="2"></circle><circle cx="124" cy="52" r="2"></circle><circle cx="96" cy="74" r="2"></circle><circle cx="124" cy="74" r="2"></circle></g>
+        </g>
+      </svg>
+    </div>
+    <div class="harms">
+      <div class="harm"><span class="hn">1</span><h3>לא בריא לנו</h3><p>חשיפה לחומרי ריסוס עלולה לגרום לגירוי בדרכי הנשימה, בעיניים ובעור. רגישים לה במיוחד ילדים, נשים בהריון וחיות מחמד. חלק מחומרי הריסוס הנפוצים כמו מלתיון, סווגו על ידי ארגון הבריאות העולמי כ"מסרטנים בסבירות גבוהה" לבני אדם.</p></div>
+      <div class="harm"><span class="hn">2</span><h3>היתושים מתחסנים</h3><p>עם הזמן היתושים מפתחים עמידות לחומרים, ונדרשים ריסוסים תכופים וחזקים יותר.</p></div>
+      <div class="harm"><span class="hn">3</span><h3>מגיע למים ולשרשרת המזון</h3><p>הרעל נשטף למים ולאדמה, פוגע בדגים ובדו־חיים, ומגיע גם לציפורים שאוכלות חרקים.</p></div>
+      <div class="harm"><span class="hn">4</span><h3>פוגע בחרקים המועילים</h3><p>חומרי הריסוס לא מבחינים בין יתוש לדבורה. גם פרפרים, חיפושיות ושפיריות, שלנו לא מפריעים ולצמחים שלנו דווקא מועילים, עלולים להיפגע.</p></div>
+    </div>
+    <div class="why-plaster">
+      <h3>למה הריסוס אינו מומלץ למיגור תופעת היתושים?</h3>
+      <p>הריסוס הורג את היתושים הבוגרים שנמצאים באוויר באותו רגע, אבל לא נוגע במקור: מים עומדים שבהם הזחלים ממשיכים לגדול. תוך ימים ספורים מגיע דור חדש, ובלי הטורפים הטבעיים שנפגעו בריסוס, לפעמים הוא אפילו גדול יותר.</p>
+    </div>
+    <div class="vs">
+      <div class="vs-col bad"><h3>ריסוס</h3><ul><li>מטפל רק ביתושים הבוגרים. הביצים עמידות בריסוס.</li><li>צריך לחזור עליו באופן קבוע לאחר תקופה</li><li>הורג גם את הטורפים הטבעיים</li><li>רעלים באוויר, במים ובאדמה</li></ul></div>
+      <div class="vs-col good"><h3>בריכה אקולוגית</h3><ul><li>מטפלת בביצים ובזחלים, במקור הבעייה</li><li>עובדת בלי הפסקה, מסביב לשעון</li><li>מזמינה טורפים טבעיים</li><li>בלי רעלים וכימיכלים</li><li>מתחזקת את עצמה</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-cont" id="containers">
+  <div class="wrap">
+    <div class="head">
+      <div class="num">04 · כלים ממוחזרים · טביעת רגל פחמנית קטנה</div>
+      <h2>כל כלי שמחזיק מים יכול להפוך לבריכה</h2>
+      <p>ייצור והובלה של מיכל חדש עולים באנרגיה, בחומרי גלם ובפליטות. כשאנחנו בונות בריכה בכלי שכבר קיים, אנחנו חוסכות את כל אלה וגם מונעות ממנו להגיע לפסולת.</p>
+    </div>
+    <div class="mosaic">
+      <div class="tile big"><span class="ico">🛁</span><h3>אמבטיה ישנה</h3><p>נפח גדול, עומק טוב, ומראה שמתאים לגינה כפרית.</p></div>
+      <div class="tile"><span class="ico">🛢️</span><h3>חצי חבית</h3><p>חבית עץ או חבית שהחזיקה מזון, חתוכה לגובה שנוח לעין.</p></div>
+      <div class="tile"><span class="ico">🪴</span><h3>עציץ או כד גדול</h3><p>אטום מבפנים, ומתאים במיוחד למרפסת.</p></div>
+    </div>
+    <div class="stats">
+      <div class="tile stat"><h3>אין ייצור חדש</h3><p>משתמשות במה שכבר קיים.</p></div>
+      <div class="tile stat"><h3>אין חפירה</h3><p>לא נוגעות באדמה ולא מפנות עפר.</p></div>
+      <div class="tile stat"><h3>אין חשמל</h3><p>אין משאבה ואין מסנן, רק צמחים ודגים.</p></div>
+    </div>
+    <p class="check">אנחנו בודקות כל כלי לפני השימוש, כדי לוודא שלא החזיק חומרים רעילים ושאין בו מתכות שעלולות לפגוע בדגים.</p>
+  </div>
+</section>
+
+<section class="s-prin" id="principles">
+  <div class="wrap">
+    <div class="num">05 · פרמקלצ'ר</div>
+    <h2>העקרונות שמנחים אותנו</h2>
+    <ul class="plist">
+      <li><p><b>לתפוס ולאגור משאבים.</b> מים, אור ושמש הופכים לבית גידול.</p></li>
+      <li><p><b>לא לייצר פסולת.</b> כלים ממוחזרים במקום מוצרים חדשים.</p></li>
+      <li><p><b>פתרונות קטנים ואיטיים.</b> בריכה אחת במרפסת אחת, ומשם השינוי מתפשט.</p></li>
+      <li><p><b>להשתמש במגוון.</b> צמחים, דגים, חרקים וציפורים, וכל אחד ממלא תפקיד.</p></li>
+      <li><p><b>כל רכיב ממלא כמה תפקידים.</b> הבריכה מפחיתה יתושים, מצננת, מושכת שפיריות ופשוט יפה.</p></li>
+      <li><p><b>להתבונן ולהגיב.</b> למדנו מניסוי וטעייה, ואנחנו ממשיכות ללמוד.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="s-about" id="about">
+  <div class="wrap">
+    <div class="frames">
+      <div class="frame"><img src="images/profile-1.jpg" alt="" style="object-position:55% 40%"><p class="cap">אביטל</p></div>
+      <div class="frame"><img src="images/profile-2.jpg?v=2" alt="" style="object-position:50% 50%"><p class="cap">נעמה</p></div>
+    </div>
+    <div>
+      <div class="num">06 · מי אנחנו</div>
+      <h2>מי אנחנו ומאיפה באנו</h2>
+      <p>פרמקלצ'ר (מאנגלית: permanent agriculture, חקלאות מתמשכת) היא גישה לתכנון גינות, בתים וקהילות בהשראת הטבע: כל רכיב תומך ברכיבים האחרים, משתמשים במה שכבר קיים, לא מייצרים פסולת, והמערכת מקיימת את עצמה לאורך זמן. למעשה, זוהי אקולוגיה לעצלנים :)</p>
+      <p>את תורת הפרמקלצ'ר ועל פלאי הבריכה האקולוגית למדנו מהמורה שלנו לפרמקלצ׳ר, ליאורה ברגר, בקורס של <a class="credit-link" href="https://www.tel-aviv.gov.il/Residents/Environment/Pages/SustainabilitySchool.aspx?IccID=322" target="_blank" rel="noopener">בית הספר לקיימות</a> של עיריית תל אביב-יפו.</p>
+      <p>מאז שיכללנו את השיטה בהרבה ניסוי וטעייה, בהרבה בריכות ובהרבה מחקר: אילו צמחים מחזיקים מעמד בשמש הישראלית, כמה דגים צריך לכל נפח, ואיך שומרים על מים צלולים לאורך כל השנה.</p>
+      <p><span class="ph">נעמה בצלאל מגיעה מעולם ניהול מערכות בהייטק.</span></p><div><span class="ph">אביטל הגיעה מעולם החינוך.</span></div><p></p>
+    </div>
+  </div>
+</section>
+
+<section class="s-contact" id="contact">
+  <div class="wrap">
+    <div class="num">07 · בואו נדבר</div>
+    <h2>רוצים בריכה קטנה משלכם?</h2>
+    <p>אנחנו בונות בריכות בהתאמה אישית, ומספקות את כל הציוד ואת דגי הגמבוזיה, כמובן.</p><div>דברו איתנו.</div><p></p>
+    <a class="btn solid" href="#"><span class="ph" style="background:none;color:inherit">[וואטסאפ]</span></a>
+    <a class="btn line" href="#"><span class="ph" style="background:none;color:inherit">[מייל / אינסטגרם]</span></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span><b>אַגְמָא</b> · בריכות אקולוגיות קטנות בכלים ממוחזרים</span><span>בהשראת עקרונות הפרמקלצ'ר</span></div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body></html>
